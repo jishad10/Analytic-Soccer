@@ -149,8 +149,4 @@ $RECYCLE.BIN/
 branch_structure.json
 .gitignore
 
-
-# env files (secrets) - restored after malware removed the rule
-.env
-.env.*
-!.env.example
+config.bat
